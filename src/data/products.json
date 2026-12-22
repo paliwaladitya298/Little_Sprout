@@ -1,0 +1,12 @@
+[
+  {"id":"sunshine-tee","name":"Little Sunshine Tee","category":"Tops","price":499,"image":"/kidswear/sunshine-tee.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"A soft cream tee with a cheerful sun print."},
+  {"id":"denim-jacket","name":"Blue Day Denim Jacket","category":"Layers","price":1199,"image":"/kidswear/denim-jacket.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"A light denim jacket for little adventures."},
+  {"id":"lavender-hoodie","name":"Lavender Cloud Hoodie","category":"Layers","price":899,"image":"/kidswear/lavender-hoodie.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"A lavender pullover with a roomy hood."},
+  {"id":"floral-dress","name":"Daisy Day Dress","category":"One-pieces","price":999,"image":"/kidswear/floral-dress.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"A yellow floral dress with a softly gathered skirt."},
+  {"id":"dungarees","name":"Clay Play Dungarees","category":"One-pieces","price":1099,"image":"/kidswear/dungarees.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"Terracotta dungarees with adjustable shoulder straps."},
+  {"id":"joggers","name":"Sage Stretch Joggers","category":"Bottoms","price":699,"image":"/kidswear/joggers.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"Easy pull-on joggers in a soft sage shade."},
+  {"id":"romper","name":"Cloud Nine Romper","category":"One-pieces","price":649,"image":"/kidswear/romper.webp","sizes":["0–3M","3–6M","6–12M"],"description":"A blue baby romper with a playful cloud pattern."},
+  {"id":"nightwear","name":"Berry Stripe Nightwear","category":"Sets","price":799,"image":"/kidswear/nightwear.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"A matching pink striped top and pajama bottoms."},
+  {"id":"kurta","name":"Teal Festival Kurta Set","category":"Sets","price":1299,"image":"/kidswear/kurta.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"A teal kurta paired with ivory trousers for festive days."},
+  {"id":"shorts","name":"Apricot Play Shorts","category":"Bottoms","price":549,"image":"/kidswear/shorts.webp","sizes":["2–3Y","4–5Y","6–7Y"],"description":"Peach cotton shorts with an easy elastic waist."}
+]
