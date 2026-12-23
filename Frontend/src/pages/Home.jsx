@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useShop } from '../context/useShop';
+import localProducts from '../data/products.json';
 import ProductItem from '../components/ProductItem';
 
 export default function Home() {
@@ -14,8 +15,8 @@ export default function Home() {
           <Link className="button" to="/collection">Shop the collection</Link>
         </div>
         <div className="hero-photos">
-          <img src={products[0].image} alt="Cream kids’ T-shirt with a bright sun print" />
-          <img src={products[4].image} alt="Terracotta children’s dungarees" />
+          <img src={localProducts[0].image} alt="Cream kids’ T-shirt with a bright sun print" />
+          <img src={localProducts[4].image} alt="Terracotta children’s dungarees" />
           <span aria-hidden="true">✳</span>
         </div>
       </section>
