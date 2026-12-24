@@ -135,3 +135,8 @@ h3 { margin: .18rem 0 0; font-size: 1rem; font-weight: 800; line-height: 1.25; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; }
 }
+
+.account-panel { max-width: 32rem; }
+.account-panel h2 { margin-bottom: .45rem; }
+.account-panel form .button { justify-self: start; margin-top: .35rem; }
+.account-actions { display: flex; flex-wrap: wrap; gap: .55rem .85rem; align-items: center; margin-top: 1rem; }

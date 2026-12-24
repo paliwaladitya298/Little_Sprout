@@ -22,3 +22,14 @@ To connect the storefront, set `VITE_API_BASE_URL=http://localhost:4000` in `Fro
 Checkout accepts a UUID v4 request ID, product IDs, sizes, quantities, and delivery details. Retry the same payload with the same request ID. Order history on the storefront keeps a local receipt. The API omits delivery details from its response and has no public order-list endpoint. Checkout records orders and does not charge a payment method.
 
 For a standalone Vercel API project, use `Backend` as its root and configure `MONGODB_URI`, `MONGODB_DB`, and `CORS_ORIGINS` through project environment variables. Configure Atlas to accept traffic from your backend's approved network.
+
+## Customer accounts
+
+Set `JWT_SECRET` in the backend environment to a private, random value of at least 32 bytes. For local development, use the Vite development URL so its auth proxy can forward the session cookie. Production auth requests are forwarded by the storefront's Vercel rewrite.
+
+- `POST /api/auth/register` with name, email, and password. Creates an account and signs in.
+- `POST /api/auth/login` with email and password.
+- `GET /api/auth/me` reads the current account.
+- `POST /api/auth/logout` revokes the JWT session and clears the cookie.
+
+Account authentication leaves guest checkout and browser-local order history available.

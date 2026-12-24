@@ -4,6 +4,7 @@ import helmet from 'helmet';
 import { connectDatabase } from './db.js';
 import { Product } from './models.js';
 import { createOrder } from './orders.js';
+import { createAuthRouter } from './auth.js';
 
 const app = express();
 const origins = (process.env.CORS_ORIGINS || 'http://localhost:5174,http://localhost:5173')
@@ -43,6 +44,11 @@ app.get('/api/products/:id', requireDatabase, async (request, response) => {
 });
 
 app.post('/api/orders', requireDatabase, createOrder);
+
+app.use('/api/auth', (_request, response, next) => {
+  response.set('Cache-Control', 'no-store');
+  next();
+}, requireDatabase, createAuthRouter(origins));
 
 app.use((_request, response) => response.status(404).json({ error: 'Endpoint not found.' }));
 

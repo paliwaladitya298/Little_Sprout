@@ -8,5 +8,6 @@ export default defineConfig({
     tailwindcss(),
     react()
   ],
-  server : {port :5174}
+  server: { port: 5174, proxy: { '/api/auth': 'http://localhost:4000' } },
+  preview: { proxy: { '/api/auth': 'http://localhost:4000' } }
 })
